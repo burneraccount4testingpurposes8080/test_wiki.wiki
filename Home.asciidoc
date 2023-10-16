@@ -1,0 +1,6 @@
+:home: https://example.org
+
+Welcome to the test_wiki wiki!
+
+
+Go to the {home}[another page].
