@@ -1,4 +1,4 @@
-:home: https://example.org
+:home: https://github.com/burneraccount4testingpurposes8080/test_wiki/wiki/Second-Page
 
 Welcome to the test_wiki wiki!
 
