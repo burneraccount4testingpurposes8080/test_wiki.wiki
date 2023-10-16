@@ -1,6 +1,16 @@
 :home: https://github.com/burneraccount4testingpurposes8080/test_wiki/wiki/Second-Page
 
+= section 1
+
 Welcome to the test_wiki wiki!
 
 
 Go to the {home}[another page].
+
+== section 2.1
+
+section 2 stuff...
+
+== section 2.2
+
+section 2 stuff...
